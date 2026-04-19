@@ -1,0 +1,90 @@
+# =========================
+# Java / Spring Boot / Maven
+# =========================
+target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# IDEs
+# =========================
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment Variables
+# =========================
+.env
+*.env
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# =========================
+# Logs & Temp
+# =========================
+logs/
+*.tmp
+*.swp
+
+# =========================
+# Node (if you add frontend later)
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# Docking / Bioinformatics Files (IMPORTANT)
+# =========================
+*.pdbqt
+*.pdb
+*.mol2
+*.sdf
+*.log
+*.dlg
+*.map
+
+# Output folders
+outputs/
+results/
+temp/
+
+# =========================
+# Security
+# =========================
+*.pem
+*.key
+*.crt
